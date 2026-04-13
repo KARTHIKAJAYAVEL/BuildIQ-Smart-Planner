@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "eY1mknw4ABDj13RY79g-I"
+uri = "file://artifacts/buildiq/public/images/hero.png"
+type = "image"
+title = "Dramatic construction site hero"
+
+[[generated]]
+id = "4gjTd-bvGl2lezwZvGwt5"
+uri = "file://artifacts/buildiq/public/images/gallery-1.png"
+type = "image"
+title = "Modern residential building"
+
+[[generated]]
+id = "RIftURbtH-kGjLR7dA8zp"
+uri = "file://artifacts/buildiq/public/images/gallery-2.png"
+type = "image"
+title = "Commercial office building"
+
+[[generated]]
+id = "XxORlxYhb-ds7hVGmuBoj"
+uri = "file://artifacts/buildiq/public/images/gallery-3.png"
+type = "image"
+title = "Interior design construction"
+
+[[generated]]
+id = "QpVICSX5AaJPg4YqrELMB"
+uri = "file://artifacts/buildiq/public/images/gallery-4.png"
+type = "image"
+title = "Smart building blueprint"
+
+[[generated]]
+id = "OVC3mG8b9BVr0n1WFEkVw"
+uri = "file://artifacts/buildiq/public/images/gallery-5.png"
+type = "image"
+title = "Luxury apartment exterior"
+
+[[generated]]
+id = "G_HlwEvXhJ7Us8-nrzJd_"
+uri = "file://artifacts/buildiq/public/images/gallery-6.png"
+type = "image"
+title = "Heavy machinery action"
